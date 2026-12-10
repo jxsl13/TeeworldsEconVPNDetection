@@ -1,6 +1,6 @@
 module github.com/jxsl13/TeeworldsEconVPNDetection
 
-go 1.25.0
+go 1.26.11
 
 require (
 	github.com/go-playground/validator/v10 v10.17.0
@@ -15,7 +15,7 @@ require (
 	github.com/knadh/koanf/providers/structs v0.1.0
 	github.com/knadh/koanf/v2 v2.0.1
 	github.com/nutsdb/nutsdb v1.0.3
-	github.com/redis/go-redis/v9 v9.4.0
+	github.com/redis/go-redis/v9 v9.6.3
 	github.com/spf13/cobra v1.8.0
 	github.com/spf13/pflag v1.0.5
 )
