@@ -1,6 +1,6 @@
 module github.com/jxsl13/TeeworldsEconVPNDetection
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/go-playground/validator/v10 v10.17.0
